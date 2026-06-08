@@ -1,0 +1,159 @@
+footer {
+  padding: 72px 48px 36px;
+
+  background: #111;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  gap: 48px;
+
+  margin-bottom: 56px;
+}
+
+.footer-brand p {
+  margin: 16px 0 24px;
+
+  font-size: 0.88rem;
+  line-height: 1.7;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 12px;
+}
+
+.social-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 36px;
+  height: 36px;
+
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+
+  color: #fff;
+  font-size: 0.9rem;
+  text-decoration: none;
+
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.social-btn:hover {
+  background: var(--red);
+}
+
+.footer-col h5 {
+  margin-bottom: 20px;
+
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.footer-col ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  list-style: none;
+}
+
+.footer-col a {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.88rem;
+  text-decoration: none;
+
+  transition: color 0.2s ease;
+}
+
+.footer-col a:hover {
+  color: #fff;
+}
+
+.footer-insta {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  width: 100%;
+  gap: 6px;
+
+  margin-top: 4px;
+}
+
+.insta-img {
+  overflow: hidden;
+
+  background: #333;
+  border-radius: 8px;
+}
+
+.insta-img img {
+  display: block;
+  width: 100%;
+  height: 94px;
+
+  object-fit: cover;
+}
+
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  justify-content: center;
+  padding-top: 28px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+
+  font-size: 0.82rem;
+}
+
+.footer-logo-text {
+  color: #fff;
+  font-family: "Playfair Display", serif;
+  font-size: 1.2rem;
+}
+
+@media (max-width: 900px) {
+  .hero-imgs {
+    display: none;
+  }
+
+  .hero::before {
+    display: none;
+  }
+
+  .about-inner,
+  .delivery-inner,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .menu-grid,
+  .events-grid,
+  .testimonials-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .blog-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 60px 24px;
+  }
+
+  .nav {
+    padding: 0 24px;
+  }
+
+  .nav-links {
+    display: none;
+  }
+}

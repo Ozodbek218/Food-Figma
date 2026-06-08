@@ -1,12 +1,10 @@
 import React from 'react'
-import Header from './Components/Header/Header'
-import Footer from './Components/Footer/Footer'
+import Pages from './Components/Pages'
 
 const App = () => {
   return (
     <div>
-      <Header/>
-      <Footer/>
+      <Pages/>
     </div>
   )
 }

@@ -1,0 +1,22 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --red: #e83a2f;
+  --dark: #1a1a1a;
+  --cream: #fdf8f3;
+  --warm: #f5efe6;
+  --text: #3a3a3a;
+  --muted: #888;
+  --border: #e8e0d5;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  background: var(--cream);
+  color: var(--text);
+}
