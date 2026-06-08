@@ -79,7 +79,7 @@ const Blog = () => {
         <div className="blog-grid">
           {blogs.map((item, index) => (
             <div className="blog-card" key={index}>
-              <div className="blog-image">
+              <div className="blog-image2">
                 <img src={item.img} alt="" />
               </div>
 
